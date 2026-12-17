@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orbe · Pequenos produtos, grandes rotinas</title>
-<meta name="description" content="A Orbe reúne apps feitos para facilitar o dia a dia de quem treina, cuida e atende pessoas. Conheça o FitFlow e o E-Travel.">
+<meta name="description" content="A Orbe reúne apps feitos para facilitar o dia a dia de quem treina, cuida e atende pessoas. Conheça o FitFlow, o E-Travel, o Painel e o Doses.">
 <meta property="og:title" content="Orbe · Pequenos produtos, grandes rotinas">
 <meta property="og:description" content="Apps para facilitar o dia a dia de quem treina, cuida e atende pessoas.">
 <meta property="og:image" content="https://orbehub.app/assets/fitflow-capa.jpg">
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1.2.1">
+<link rel="stylesheet" href="/style.css?v=1.4.0">
 <script>
   // Escolhe o idioma antes de desenhar a página (evita "piscar" em português)
   (function(){var l;try{l=localStorage.getItem('orbe-lang')}catch(e){}
@@ -45,13 +45,7 @@
         <li><button type="button" data-lang="en" aria-pressed="false">English <span class="ok" aria-hidden="true">✓</span></button></li>
       </ul>
     </div>
-    <div class="apps">
-      <button type="button" class="cta" id="apps-btn" aria-haspopup="true" aria-expanded="false" aria-controls="apps-menu"><span data-i18n="ctaLogin">Entrar</span><svg class="caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-      <ul class="apps-menu" id="apps-menu" hidden>
-        <li><a href="https://fitflow.orbehub.app"><span class="app-ic ff"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#0b0f14"/></svg></span><span>FitFlow<small data-i18n="menuFf">treino e dieta</small></span></a></li>
-        <li><a href="https://e-travel.orbehub.app"><span class="app-ic et"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="#141414"/></svg></span><span>E-Travel<small data-i18n="menuEt">gastos e roteiro de viagem</small></span></a></li>
-      </ul>
-    </div>
+    <a class="cta" href="https://painel.orbehub.app" data-i18n="ctaLogin">Acessar painel</a>
   </div>
 </header>
 
@@ -83,6 +77,35 @@
         <span class="more" data-i18n="ffMore">Ver vídeo de apresentação →</span>
       </span>
     </button>
+    <button class="card pf pa" type="button" data-product="painel" aria-haspopup="dialog">
+      <span class="st"><i></i><span data-i18n="stLive">disponível · beta</span></span>
+      <span class="orb" aria-hidden="true"><span class="r r1"></span><span class="r r2"></span><span class="core">HUB</span>
+        <span class="sat" style="background:#bef264;top:6px;left:38%">FitFlow</span><span class="sat" style="background:#7dd3fc;top:58px;right:8%">E-Travel</span><span class="sat" style="background:#f9a8d4;bottom:8px;left:42%">Doses</span><span class="sat" style="background:#fca5a5;top:70px;left:6%">Estudos</span><span class="sat" style="background:#6ee7b7;bottom:30px;right:14%">Financeiro</span></span>
+      <h3>Painel</h3>
+      <p data-i18n="pnText">Seus apps giram em volta de um lugar só, com agenda e tarefas.</p>
+      <span class="more" data-i18n="ffMore">Ver vídeo de apresentação →</span>
+    </button>
+    <button class="card pf do" type="button" data-product="doses" aria-haspopup="dialog">
+      <span class="st"><i></i><span data-i18n="stLive">disponível · beta</span></span>
+      <span class="blister" aria-hidden="true"><span class="ok"></span><span class="ok"></span><span class="ok"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span></span>
+      <h3>Doses</h3>
+      <p data-i18n="dsText">Lembra a hora de cada remédio e registra o que você tomou.</p>
+      <span class="more" data-i18n="ffMore">Ver vídeo de apresentação →</span>
+    </button>
+    <button class="card pf es" type="button" data-product="estudos" aria-haspopup="dialog">
+      <span class="st"><i></i><span data-i18n="stModule">módulo do painel</span></span>
+      <span class="books" aria-hidden="true"><span style="background:#fca5a5;height:130px">Inglês</span><span style="background:#fde68a;height:110px">Python</span><span style="background:#a5b4fc;height:140px">Design</span><span style="background:#6ee7b7;height:100px">Finanças</span><span style="background:#f9a8d4;height:125px">Nutrição</span><span style="background:#7dd3fc;height:115px">SQL</span></span>
+      <h3>Estudos</h3>
+      <p data-i18n="esText">Todos os seus cursos numa estante, direto do Notion.</p>
+      <span class="more" data-i18n="ffMore">Ver vídeo de apresentação →</span>
+    </button>
+    <button class="card pf fi solid" type="button" data-product="financeiro" aria-haspopup="dialog">
+      <span class="st"><i></i><span data-i18n="stModule">módulo do painel</span></span>
+      <span class="cheque" aria-hidden="true"><span class="ln"><span data-i18n="fiPay">Pague por este</span><b>€ 930,00</b></span><span class="ln"><span data-i18n="fiTo">a</span><span data-i18n="fiBill">Aluguel · vence 05/01</span></span><span class="ln"><span>Pocket</span><span data-i18n="fiPocket">Aluguel · 100%</span></span></span>
+      <h3>Financeiro</h3>
+      <p data-i18n="fiText">Contas a vencer, gastos do mês e metas num lugar só.</p>
+      <span class="more" data-i18n="ffMore">Ver vídeo de apresentação →</span>
+    </button>
     <article class="card dim">
       <span class="st"><i></i><span data-i18n="stIdea">ideia</span></span>
       <div class="thumb empty" aria-hidden="true"><span class="ring"></span><span class="ring r2"></span></div>
@@ -94,7 +117,7 @@
   <section id="sobre" class="about wrap">
     <div class="eyebrow" data-i18n="aboutEyebrow">Sobre a Orbe</div>
     <h2 data-i18n-html="aboutTitle">Cada produto resolve um problema, <b>e resolve bem.</b></h2>
-    <p data-i18n="aboutText">A Orbe é a casa dos apps que estou criando. Começou com o FitFlow, para quem vive de treino e nutrição, ganhou o E-Travel, para quem gosta de viajar, e vai crescer com novos produtos simples, rápidos e feitos para o dia a dia de verdade.</p>
+    <p data-i18n="aboutText">A Orbe é a casa dos apps que estou criando. Começou com o FitFlow, para quem vive de treino e nutrição, ganhou o E-Travel, para quem gosta de viajar, o Doses, para lembrar os remédios, e o Painel, que junta tudo num lugar só. E vai crescer com novos produtos simples, rápidos e feitos para o dia a dia de verdade.</p>
   </section>
 
   <section id="contato" class="contact wrap">
@@ -123,6 +146,6 @@
   </div>
 </dialog>
 
-<script src="/script.js?v=1.2.1"></script>
+<script src="/script.js?v=1.4.0"></script>
 </body>
 </html>

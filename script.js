@@ -1,16 +1,14 @@
 // ---------- Textos em inglês (o português já está no index.html) ----------
 const EN = {
   docTitle: 'Orbe · Small products, big routines',
-  docDesc: 'Orbe brings together simple apps to organize your routine. Meet FitFlow and E-Travel.',
+  docDesc: 'Orbe brings together simple apps to organize your routine. Meet FitFlow, E-Travel, the Dashboard and Doses.',
   logoAria: 'Orbe, home page',
   navAria: 'Main',
   langAria: 'Language',
   navProducts: 'Products',
   navAbout: 'About',
   navContact: 'Contact',
-  ctaLogin: 'Sign in',
-  menuFf: 'workouts and nutrition',
-  menuEt: 'trip expenses and itinerary',
+  ctaLogin: 'Open dashboard',
   heroTitle: 'Small products,<br><b>big routines.</b>',
   heroText: 'Orbe brings together simple apps to organize your routine: workouts, nutrition, travel and whatever comes next.',
   stLive: 'available · beta',
@@ -29,11 +27,20 @@ const EN = {
   ideaText: 'Tell us what would make your work easier. The next idea could be yours.',
   aboutEyebrow: 'About Orbe',
   aboutTitle: 'Each product solves one problem, <b>and solves it well.</b>',
-  aboutText: "Orbe is the home of the apps I'm building. It started with FitFlow, for people who live and breathe training and nutrition, then came E-Travel, for people who love to travel, and it will keep growing with new products that are simple, fast and made for real life.",
+  aboutText: "Orbe is the home of the apps I'm building. It started with FitFlow, for people who live and breathe training and nutrition, then came E-Travel, for people who love to travel, Doses, to remember your medicines, and the Dashboard, which brings it all together. And it will keep growing with new products that are simple, fast and made for real life.",
   contactEyebrow: 'Contact',
   contactTitle: 'Want to talk about the products?',
   contactText: 'Send a message with your question, suggestion or app idea.',
   closeAria: 'Close video',
+  stModule: 'dashboard module',
+  pnText: 'Your apps orbit one single place, with calendar and tasks.',
+  dsText: 'Reminds you when to take each medicine and logs what you took.',
+  esText: 'All your courses on one shelf, straight from Notion.',
+  fiText: 'Bills due, monthly spending and goals in one place.',
+  fiPay: 'Pay to',
+  fiTo: 'for',
+  fiBill: 'Rent · due 05/01',
+  fiPocket: 'Rent · 100%',
 };
 
 // Cada produto: vídeo, capa, textos da janela e link, nos dois idiomas
@@ -53,6 +60,38 @@ const PRODUCTS = {
           text: 'Os gastos e o roteiro da sua viagem num lugar só.', cta: 'Acessar o E-Travel →', aria: 'Vídeo de apresentação do E-Travel' },
     en: { video: '/assets/etravel-presentation-en.mp4', poster: '/assets/etravel-cover-en.jpg',
           text: 'Your trip expenses and itinerary in one place.', cta: 'Go to E-Travel →', aria: 'E-Travel intro video' },
+  },
+  painel: {
+    name: 'Painel',
+    url: 'https://painel.orbehub.app',
+    pt: { video: '/assets/painel-apresentacao.mp4', poster: '/assets/painel-capa.jpg',
+          text: 'Todos os seus apps num lugar só, com agenda e tarefas.', cta: 'Acessar o painel →', aria: 'Vídeo de apresentação do Painel' },
+    en: { video: '/assets/painel-presentation-en.mp4', poster: '/assets/painel-cover-en.jpg',
+          text: 'All your apps in one place, with calendar and tasks.', cta: 'Open the dashboard →', aria: 'Dashboard intro video' },
+  },
+  doses: {
+    name: 'Doses',
+    url: 'https://doses.orbehub.app',
+    pt: { video: '/assets/doses-apresentacao.mp4', poster: '/assets/doses-capa.jpg',
+          text: 'Lembra e registra seus remédios. Não substitui a orientação médica.', cta: 'Acessar o Doses →', aria: 'Vídeo de apresentação do Doses' },
+    en: { video: '/assets/doses-presentation-en.mp4', poster: '/assets/doses-cover-en.jpg',
+          text: 'Reminds you and logs your medicines. Not a substitute for medical advice.', cta: 'Go to Doses →', aria: 'Doses intro video' },
+  },
+  estudos: {
+    name: 'Estudos',
+    url: 'https://painel.orbehub.app',
+    pt: { video: '/assets/estudos-apresentacao.mp4', poster: '/assets/estudos-capa.jpg',
+          text: 'Seus cursos do Notion dentro do painel.', cta: 'Acessar o painel →', aria: 'Vídeo de apresentação do Estudos' },
+    en: { video: '/assets/estudos-presentation-en.mp4', poster: '/assets/estudos-cover-en.jpg',
+          text: 'Your Notion courses inside the dashboard.', cta: 'Open the dashboard →', aria: 'Estudos intro video' },
+  },
+  financeiro: {
+    name: 'Financeiro',
+    url: 'https://painel.orbehub.app',
+    pt: { video: '/assets/financeiro-apresentacao.mp4', poster: '/assets/financeiro-capa.jpg',
+          text: 'Contas, gastos e metas dentro do painel.', cta: 'Acessar o painel →', aria: 'Vídeo de apresentação do Financeiro' },
+    en: { video: '/assets/financeiro-presentation-en.mp4', poster: '/assets/financeiro-cover-en.jpg',
+          text: 'Bills, spending and goals inside the dashboard.', cta: 'Open the dashboard →', aria: 'Financeiro intro video' },
   },
 };
 
@@ -108,15 +147,6 @@ langBtn.addEventListener('click', (e) => { e.stopPropagation(); abrirMenu(langMe
 langMenu.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); abrirMenu(false); langBtn.focus(); }));
 document.addEventListener('click', (e) => { if (!e.target.closest('.lang')) abrirMenu(false); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !langMenu.hidden) { abrirMenu(false); langBtn.focus(); } });
-
-// Botão "Entrar": abre a lista com os apps
-const appsBtn = document.getElementById('apps-btn');
-const appsMenu = document.getElementById('apps-menu');
-const abrirApps = (abrir) => { appsMenu.hidden = !abrir; appsBtn.setAttribute('aria-expanded', String(abrir)); };
-appsBtn.addEventListener('click', (e) => { e.stopPropagation(); abrirMenu(false); abrirApps(appsMenu.hidden); });
-langBtn.addEventListener('click', () => abrirApps(false));
-document.addEventListener('click', (e) => { if (!e.target.closest('.apps')) abrirApps(false); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !appsMenu.hidden) { abrirApps(false); appsBtn.focus(); } });
 
 setLang(document.documentElement.getAttribute('data-lang') || 'pt');
 
