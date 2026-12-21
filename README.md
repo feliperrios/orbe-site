@@ -9,6 +9,9 @@ Site estático (HTML, CSS e JS puros, sem build). Hospedado no Cloudflare Pages,
 - `_headers`: segurança (CSP, HSTS) e cache no Cloudflare. Mudou o `<script>` dentro do `index.html`? Atualize o `sha256` da CSP, senão ele é bloqueado
 - `privacidade.html`: política de privacidade do site (PT/EN)
 - `favicon.svg`: ícone da aba
+- `404.html`: página de endereço errado (o Cloudflare mostra sozinho)
+- `robots.txt` e `sitemap.xml`: para o Google. Página nova no site entra no `sitemap.xml`
+- `assets/compartilhar.png`: imagem que aparece ao mandar o link no WhatsApp (1200 x 630)
 
 ## Configuração no Cloudflare Pages (uma vez só)
 - Framework preset: None
