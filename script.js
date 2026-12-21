@@ -32,6 +32,7 @@ const EN = {
   contactTitle: 'Want to talk about the products?',
   contactText: 'Send a message with your question, suggestion or app idea.',
   closeAria: 'Close video',
+  privacy: 'Privacy',
   stModule: 'dashboard module',
   pnText: 'Your apps orbit one single place, with calendar and tasks.',
   dsText: 'Reminds you when to take each medicine and logs what you took.',
