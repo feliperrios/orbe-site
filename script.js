@@ -10,7 +10,10 @@ const EN = {
   navContact: 'Contact',
   ctaLogin: 'Open dashboard',
   heroTitle: 'Small products,<br><b>big routines.</b>',
-  heroText: 'Orbe brings together simple apps to organize your routine: workouts, nutrition, travel and whatever comes next.',
+  heroText: 'Orbe brings together simple apps to organize your routine: workouts, nutrition, travel, bills and shopping.',
+  ctaTrial: 'Try it free for 60 days',
+  trialNote: 'Create your account and use every available module, no card needed. When the trial ends, the modules are locked and your data is kept.',
+  menuAria: 'Menu',
   stLive: 'available · beta',
   ffText: 'Clients, personal trainers and nutritionists connected in one app.',
   ffMore: 'Watch the intro video →',
@@ -32,16 +35,30 @@ const EN = {
   contactTitle: 'Want to talk about the products?',
   contactText: 'Send a message with your question, suggestion or app idea.',
   closeAria: 'Close video',
+  ideaMore: 'Send an idea →',
   privacy: 'Privacy',
+  terms: 'Terms',
   stModule: 'dashboard module',
   pnText: 'Your apps orbit one single place, with calendar and tasks.',
   dsText: 'Reminds you when to take each medicine and logs what you took.',
-  esText: 'All your courses on one shelf, straight from Notion.',
   fiText: 'Bills due, monthly spending and goals in one place.',
   fiPay: 'Pay to',
   fiTo: 'for',
   fiBill: 'Rent · due 05/01',
   fiPocket: 'Rent · 100%',
+  tryFree: 'Try it free →',
+  coTitle: 'Shopping',
+  coText: 'Shared grocery lists, and the bill split between friends.',
+  coItem1: 'Pizza',
+  coItem2: 'Drinks',
+  coSplit: 'Split by 3',
+  ecTitle: 'Office',
+  ecText: 'Projects, tasks and deadlines, with your day already organized.',
+  ecTodo: 'To do',
+  ecDoing: 'Doing',
+  ecDone: 'Done',
+  tcTitle: 'Full screen',
+  tcText: 'Clock, weather and your modules on a tablet, always in sight.',
 };
 
 // Cada produto: vídeo, capa, textos da janela e link, nos dois idiomas
@@ -77,14 +94,6 @@ const PRODUCTS = {
           text: 'Lembra e registra seus remédios. Não substitui a orientação médica.', cta: 'Acessar o Doses →', aria: 'Vídeo de apresentação do Doses' },
     en: { video: '/assets/doses-presentation-en.mp4', poster: '/assets/doses-cover-en.jpg',
           text: 'Reminds you and logs your medicines. Not a substitute for medical advice.', cta: 'Go to Doses →', aria: 'Doses intro video' },
-  },
-  estudos: {
-    name: 'Estudos',
-    url: 'https://painel.orbehub.app',
-    pt: { video: '/assets/estudos-apresentacao.mp4', poster: '/assets/estudos-capa.jpg',
-          text: 'Seus cursos do Notion dentro do painel.', cta: 'Acessar o painel →', aria: 'Vídeo de apresentação do Estudos' },
-    en: { video: '/assets/estudos-presentation-en.mp4', poster: '/assets/estudos-cover-en.jpg',
-          text: 'Your Notion courses inside the dashboard.', cta: 'Open the dashboard →', aria: 'Estudos intro video' },
   },
   financeiro: {
     name: 'Financeiro',
@@ -140,14 +149,14 @@ function setLang(l) {
   try { localStorage.setItem('orbe-lang', l); } catch (e) {}
 }
 
-// Botão do globo: abre e fecha a lista de idiomas
-const langBtn = document.getElementById('lang-btn');
-const langMenu = document.getElementById('lang-menu');
-const abrirMenu = (abrir) => { langMenu.hidden = !abrir; langBtn.setAttribute('aria-expanded', String(abrir)); };
-langBtn.addEventListener('click', (e) => { e.stopPropagation(); abrirMenu(langMenu.hidden); });
-langMenu.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); abrirMenu(false); langBtn.focus(); }));
-document.addEventListener('click', (e) => { if (!e.target.closest('.lang')) abrirMenu(false); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !langMenu.hidden) { abrirMenu(false); langBtn.focus(); } });
+// Listas do topo (idioma e, no celular, o menu): abrem e fecham com toque fora ou Esc
+const listas = [['lang-btn', 'lang-menu'], ['menu-btn', 'menu-lista']].map(ids => ids.map(id => document.getElementById(id)));
+const abrir = (btn, lista, sim) => { lista.hidden = !sim; btn.setAttribute('aria-expanded', String(sim)); };
+listas.forEach(([btn, lista]) => btn.addEventListener('click', () => abrir(btn, lista, lista.hidden)));
+document.addEventListener('click', (e) => listas.forEach(([btn, lista]) => { if (!btn.parentElement.contains(e.target)) abrir(btn, lista, false); }));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') listas.forEach(([btn, lista]) => { if (!lista.hidden) { abrir(btn, lista, false); btn.focus(); } }); });
+document.querySelectorAll('.lang-menu [data-lang]').forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); abrir(...listas[0], false); listas[0][0].focus(); }));
+document.querySelectorAll('#menu-lista a').forEach(a => a.addEventListener('click', () => abrir(...listas[1], false)));
 
 setLang(document.documentElement.getAttribute('data-lang') || 'pt');
 
