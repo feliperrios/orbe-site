@@ -4,10 +4,11 @@ Site estático (HTML, CSS e JS puros, sem build). Hospedado no Cloudflare Pages,
 
 - `index.html`: a página
 - `style.css`: o visual (cores do Órbita, layout Destaque)
-- `script.js`: troca de idioma (PT/EN, botão do globo) e abre o vídeo do FitFlow ao clicar no card. Os textos em inglês ficam no topo deste arquivo
+- `script.js`: troca de idioma (PT/EN, botão do globo) e abre o vídeo do produto ao clicar no card (Compras, Escritório e Tela cheia ainda não têm vídeo e abrem o Painel). Os textos em inglês ficam no topo deste arquivo
 - `assets/`: vídeos de apresentação do FitFlow e do E-Travel (PT e EN), capas e miniaturas. Os dados de cada produto (vídeo, link, textos da janela) ficam no objeto PRODUCTS do script.js
 - `_headers`: segurança (CSP, HSTS) e cache no Cloudflare. Mudou o `<script>` dentro do `index.html`? Atualize o `sha256` da CSP, senão ele é bloqueado
 - `privacidade.html`: política de privacidade do site (PT/EN)
+- `assets/fontes/`: Sora, Inter e Space Grotesk (licença OFL), servidas pelo próprio site
 - `favicon.svg`: ícone da aba
 - `404.html`: página de endereço errado (o Cloudflare mostra sozinho)
 - `robots.txt` e `sitemap.xml`: para o Google. Página nova no site entra no `sitemap.xml`
@@ -18,3 +19,4 @@ Site estático (HTML, CSS e JS puros, sem build). Hospedado no Cloudflare Pages,
 - Build command: (vazio)
 - Build output directory: `/`
 - Domínios: `orbehub.app` e `www.orbehub.app` (o www redireciona para o principal)
+- Contagem de visitas: Workers & Pages > o projeto > Metrics > Web Analytics > Enable. O Cloudflare põe o script sozinho na próxima publicação; a CSP já libera
