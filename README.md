@@ -4,8 +4,8 @@ Site estático (HTML, CSS e JS puros, sem build). Hospedado no Cloudflare Pages,
 
 - `index.html`: a página
 - `style.css`: o visual (base neutra em grafite e branco; cada card usa a cor do seu app e o verde é do FitFlow)
-- `script.js`: troca de idioma (PT/EN, botão do globo) e abre o vídeo do produto ao clicar no card (Compras, Escritório e Tela cheia ainda não têm vídeo e abrem o Painel). Os textos em inglês ficam no topo deste arquivo
-- `assets/`: vídeos de apresentação do FitFlow e do E-Travel (PT e EN), capas e miniaturas. Os dados de cada produto (vídeo, link, textos da janela) ficam no objeto PRODUCTS do script.js
+- `script.js`: troca de idioma (PT/EN, botão do globo) e abre o vídeo do produto pelo botão do card (Compras e Escritório ainda não têm vídeo). Os cards empilhados são `<details>`: abrem e fecham sem script. Os textos em inglês ficam no topo deste arquivo
+- `assets/`: vídeos de apresentação dos apps (PT e EN), capas. Os dados de cada produto (vídeo, link, textos da janela) ficam no objeto PRODUCTS do script.js
 - `_headers`: segurança (CSP, HSTS) e cache no Cloudflare. Mudou o `<script>` dentro do `index.html`? Atualize o `sha256` da CSP, senão ele é bloqueado
 - `privacidade.html`: política de privacidade do site (PT/EN)
 - `assets/fontes/`: Sora, Inter e Space Grotesk (licença OFL), servidas pelo próprio site
