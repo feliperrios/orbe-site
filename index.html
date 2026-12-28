@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#0e0f11">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=1.7.0">
+<link rel="stylesheet" href="/style.css?v=1.7.1">
 <script>
   // Escolhe o idioma antes de desenhar a página (evita "piscar" em português)
   (function(){var l;try{l=localStorage.getItem('orbe-lang')}catch(e){}
@@ -70,9 +70,8 @@
     </section>
     <section id="produtos" class="pilha" data-i18n-aria="navProducts" aria-label="Produtos">
       <details class="app" name="apps" style="--c:#bef264">
-        <summary><h2 id="n-fitflow">FitFlow</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-fitflow">FitFlow</h2><span class="desc" data-i18n="ffText">Aluno, personal e nutricionista conectados no mesmo app.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="ffText">Aluno, personal e nutricionista conectados no mesmo app.</p>
           <p class="acoes"><a class="acao cheia" href="https://fitflow.orbehub.app" aria-describedby="n-fitflow" data-i18n="abrirApp">Abrir</a><button type="button" class="acao" data-product="fitflow" aria-haspopup="dialog" aria-describedby="n-fitflow" data-i18n="verVideo">Ver o vídeo</button></p>
           <div class="ui" aria-hidden="true"><div class="tel t-ff"><b class="faixa" data-i18n="uiTreino">Peito e tríceps</b><div class="cx">
           <p><span><span data-i18n="uiEx1">Supino reto</span><small>4 × 10, 40 kg</small></span><i class="on"></i></p>
@@ -82,9 +81,8 @@
         </div>
       </details>
       <details class="app" name="apps" style="--c:#ffd23f">
-        <summary><h2 id="n-etravel">E-Travel</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-etravel">E-Travel</h2><span class="desc" data-i18n="etText">Gastos e roteiro da viagem, mesmo sem internet.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="etText">Gastos e roteiro da viagem, mesmo sem internet.</p>
           <p class="acoes"><a class="acao cheia" href="https://e-travel.orbehub.app" aria-describedby="n-etravel" data-i18n="abrirApp">Abrir</a><button type="button" class="acao" data-product="etravel" aria-haspopup="dialog" aria-describedby="n-etravel" data-i18n="verVideo">Ver o vídeo</button></p>
           <div class="ui" aria-hidden="true"><div class="tel t-et"><b class="faixa" data-i18n="uiViagem">Lisboa e Porto</b><p class="dia" data-i18n="uiDia">Dia 3 de 7</p>
           <p class="lin"><b>09:00</b><span data-i18n="uiL1">Torre de Belém</span></p>
@@ -94,41 +92,36 @@
         </div>
       </details>
       <details class="app" name="apps" style="--c:#f2f3f5">
-        <summary><h2 id="n-painel" data-i18n="painelNome">Painel</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-painel" data-i18n="painelNome">Painel</h2><span class="desc" data-i18n="pnText">Seus apps num lugar só, com agenda e tarefas.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="pnText">Seus apps num lugar só, com agenda e tarefas.</p>
           <p class="acoes"><a class="acao cheia" href="https://painel.orbehub.app" aria-describedby="n-painel" data-i18n="abrirApp">Abrir</a><button type="button" class="acao" data-product="painel" aria-haspopup="dialog" aria-describedby="n-painel" data-i18n="verVideo">Ver o vídeo</button></p>
           <div class="ui" aria-hidden="true"><div class="p-pn"><div><b data-i18n="uiHoje">Hoje</b><p><i style="background:#bef264"></i><span data-i18n="uiA1">Treino, 18:00</span></p><p><i style="background:#f9a8d4"></i><span data-i18n="uiA2">Remédio, 21:00</span></p></div><div><b data-i18n="uiTarefas">Tarefas</b><p><i class="q on"></i><span data-i18n="uiT1">Pagar a internet</span></p><p><i class="q"></i><span data-i18n="uiT2">Comprar café</span></p></div></div></div>
         </div>
       </details>
       <details class="app" name="apps" style="--c:#f9a8d4">
-        <summary><h2 id="n-doses">Doses</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-doses">Doses</h2><span class="desc" data-i18n="dsText">A hora de cada remédio.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="dsText">A hora de cada remédio.</p>
           <p class="acoes"><a class="acao cheia" href="https://doses.orbehub.app" aria-describedby="n-doses" data-i18n="abrirApp">Abrir</a><button type="button" class="acao" data-product="doses" aria-haspopup="dialog" aria-describedby="n-doses" data-i18n="verVideo">Ver o vídeo</button></p>
           <div class="ui" aria-hidden="true"><div class="p-ds"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
         </div>
       </details>
       <details class="app" name="apps" style="--c:#7db4ff">
-        <summary><h2 id="n-financeiro" data-i18n="fiTitle">Financeiro</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-financeiro" data-i18n="fiTitle">Financeiro</h2><span class="desc" data-i18n="fiText">Contas, gastos e metas, dentro do Painel.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="fiText">Contas, gastos e metas, dentro do Painel.</p>
           <p class="acoes"><a class="acao cheia" href="https://painel.orbehub.app" aria-describedby="n-financeiro" data-i18n="abrirApp">Abrir</a><button type="button" class="acao" data-product="financeiro" aria-haspopup="dialog" aria-describedby="n-financeiro" data-i18n="verVideo">Ver o vídeo</button></p>
           <div class="ui" aria-hidden="true"><div class="p-li"><p><span data-i18n="uiC1">Aluguel</span><b data-i18n="uiV1">€ 930,00</b></p><p><span data-i18n="uiC2">Internet</span><b data-i18n="uiV2">€ 45,00</b></p><p class="ok"><span data-i18n="uiC3">Celular</span><b data-i18n="uiPaga">paga</b></p></div></div>
         </div>
       </details>
       <details class="app" name="apps" style="--c:#fbbf24">
-        <summary><h2 id="n-compras" data-i18n="coTitle">Compras</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-compras" data-i18n="coTitle">Compras</h2><span class="desc" data-i18n="coText">Listas e conta dividida, dentro do Painel.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="coText">Listas e conta dividida, dentro do Painel.</p>
           <p class="acoes"><a class="acao cheia" href="https://painel.orbehub.app" aria-describedby="n-compras" data-i18n="abrirApp">Abrir</a></p>
           <div class="ui" aria-hidden="true"><div class="p-li p-co"><p><i class="q on"></i><span data-i18n="uiM1">Café</span></p><p><i class="q on"></i><span data-i18n="uiM2">Arroz</span></p><p><i class="q"></i><span data-i18n="uiM3">Azeite</span></p></div></div>
         </div>
       </details>
       <details class="app" name="apps" style="--c:#38bdf8">
-        <summary><h2 id="n-escritorio" data-i18n="ecTitle">Escritório</h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
+        <summary><span class="nome"><h2 id="n-escritorio" data-i18n="ecTitle">Escritório</h2><span class="desc" data-i18n="ecText">Projetos e tarefas, dentro do Painel.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="vert" d="M12 5v14"/><path d="M5 12h14"/></svg></summary>
         <div class="dentro">
-          <p data-i18n="ecText">Projetos e tarefas, dentro do Painel.</p>
           <p class="acoes"><a class="acao cheia" href="https://painel.orbehub.app" aria-describedby="n-escritorio" data-i18n="abrirApp">Abrir</a></p>
           <div class="ui" aria-hidden="true"><div class="p-ec"><span><i></i><i></i><i></i></span><span><i></i><i></i></span><span><i></i></span></div></div>
         </div>
@@ -180,6 +173,6 @@
   </div>
 </dialog>
 
-<script src="/script.js?v=1.7.0"></script>
+<script src="/script.js?v=1.7.1"></script>
 </body>
 </html>
