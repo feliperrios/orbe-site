@@ -116,7 +116,7 @@ h2{font:600 clamp(27px,3.4vw,42px)/1.14 var(--display);letter-spacing:-.025em;te
 .breve{padding-block:96px 0}
 .breve ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
 .breve li{min-height:172px;border:1.5px dashed #4a4f57;border-radius:24px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;color:#d5d8dd}
-.breve li:first-child{grid-column:span 2}
+.breve li:nth-child(-n+2){grid-column:span 2}
 .breve h3{font:600 22px/1.1 var(--display);letter-spacing:-.02em}
 .breve p{font-size:15px;color:var(--mut);margin-top:6px}
 
@@ -179,6 +179,6 @@ dialog[data-product="financeiro"] .modal-foot .btn{background:#7db4ff;color:#0b0
   .nav .logo{font-size:0;gap:0}
   .lang-btn{padding:0 8px}
   .breve ul{grid-template-columns:1fr}
-  .breve li:first-child{grid-column:auto}
+  .breve li:nth-child(-n+2){grid-column:auto}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
