@@ -41,8 +41,6 @@ const EN = {
   eb2: 'Clients, workouts and assessments.',
   eb3n: 'Books',
   eb3: 'Reading clubs with a ranking.',
-  eb4n: 'Meu Chef',
-  eb4: 'Recipes, costs and shopping list.',
   eb5n: 'Calendar',
   eb5: 'Appointments from every module.',
   eb6n: 'Yoga',
@@ -74,6 +72,12 @@ const EN = {
   uiM1: 'Coffee',
   uiM2: 'Rice',
   uiM3: 'Olive oil',
+  chText: 'Your recipes, their cost and step-by-step cooking, inside the Dashboard.',
+  uiCh1: '€0.60',
+  uiCh2: 'Mushrooms',
+  uiCh3: '€2.40',
+  uiCh4: 'Parmesan',
+  uiCh5: '€1.10',
 };
 
 // Cada produto: vídeo, capa, textos da janela e link, nos dois idiomas
