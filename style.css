@@ -60,6 +60,8 @@ h2{font:600 clamp(27px,3.4vw,42px)/1.14 var(--display);letter-spacing:-.025em;te
 }
 .cta:active,.btn:active,.acao:active{transform:scale(1.1,.92)}
 /* cor atrás dos botões do topo, sem ela o vidro não aparece no fundo escuro */
+/* o brilho passa da borda da tela: sem o clip no html, o celular rola para o lado */
+html{overflow-x:clip}
 .luz{position:relative;display:inline-flex}
 .luz::before{content:"";position:absolute;inset:-22px -28px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side at 28% 45%,#7db4ffb3,transparent),radial-gradient(closest-side at 74% 60%,#f9a8d499,transparent)}
 @media (prefers-reduced-transparency:reduce){
